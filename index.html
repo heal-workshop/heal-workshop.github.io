@@ -1,381 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>HEAL@CHI'26</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://unpkg.com/tachyons/css/tachyons.min.css">
-<link rel="stylesheet" href="./style.css">
-
-<script>
-    document.addEventListener('DOMContentLoaded', function() {
-    const readMoreBtn = document.querySelector('.read-more');
-    const readLessBtn = document.querySelector('.read-less');
-    const bioHidden = document.querySelector('.bio-hidden');
-
-    readMoreBtn.addEventListener('click', function() {
-        bioHidden.style.display = 'block';
-        readMoreBtn.style.display = 'none';
-    });
-
-    readLessBtn.addEventListener('click', function() {
-        bioHidden.style.display = 'none';
-        readMoreBtn.style.display = 'inline';
-    });
-});
-</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HEAL @ CHI 2027 — Evaluating Evaluations</title>
+    <meta name="description" content="Join HEAL at CHI 2027 in Pittsburgh to explore Evaluating Evaluations and examine the quality, validity, and consequences of language model evaluation methods.">
+    <link rel="stylesheet" href="style_2027.css">
 </head>
-
-<body class="sans-serif">
-    <header class="sans-serif">
-        <div class="cover bg-left bg-center-l accent-bg" style="background-image: url('assets/chi2026-banner-full.png');">
-            <div class="pb4 pb4-m pb4-l">
-                <nav class="dt w-100 mw8 center">
-                    <div class="dtc w6 v-mid pa1">
-                        <a href="" class="f4 fw5 dib no-underline grow white pa2 grow">
-                            HEAL@CHI'26
-                        </a>
+<body id="top">
+    <a class="skip" href="#overview">Skip to content</a>
+    <header class="masthead">
+        <nav class="wrap" aria-label="Main">
+            <a class="brand" href="#top">HEAL <span>@</span> CHI ’27</a>
+            <button type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            <div id="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#cfp">Call for Participation</a>
+                <a href="#dates">Important Dates</a>
+                <a href="#keynote">Program</a>
+                <a href="#organizers">Organizers</a>
+                <details>
+                    <summary>Past Workshops</summary>
+                    <div class="editions">
+                        <a href="chi2026.html">CHI 2026</a>
+                        <a href="chi2025.html">CHI 2025</a>
+                        <a href="chi2024.html">CHI 2024</a>
                     </div>
-                    <div class="dtc v-mid tr pa3">
-                        <a class="f6 fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3" href="#cfp">Call for
-                            Participation</a>
-                        <a class="f6 fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3" href="#accepted">Accepted Work</a>
-                        <a class="f6 fw4 hover-white no-underline white-70 dn dib-l pv2 ph3" href="#info">Key Information & Agenda</a>
-                        <a class="f6 fw4 hover-white no-underline white-70 dn dib-l pv2 ph3" href="chi2025.html">CHI 2025</a>
-                        <a class="f6 fw4 hover-white no-underline white-70 dn dib-l pv2 ph3" href="chi2024.html">CHI 2024</a>
-                    </div>
-                </nav>
-                <div class="tc-l mt4 mt5-m mt6-l ph5 w-75 center">
-                    <h1 class="f2 f1-l fw6 white-90 mb0 lh-title"><b>HEAL @ CHI 2026</b><br><b>H</b>uman-centered <b>E</b>valuation and<br><b>A</b>uditing of <b>L</b>anguage Models</h1>
-                    <h2 class="fw3 f3 white-80 mt3 mb4">Barcelona | April 13-17, 2026</h2>
-                    <h3 class="fw3 f3 white-90 mt3 mb4 white accent-bg">Wednesday, April 15, 2026 – Long, Open-door<br>(14:15 – 15:45 CEST and 16:30 – 18:00 CEST)</h3>
-                </div>
+                </details>
             </div>
+        </nav>
+
+        <div class="hero">
+            <p class="edition">HEAL @ CHI 2027</p>
+            <h1>Evaluating Evaluations</h1>
+            <p class="subtitle">Fourth Workshop on <strong>H</strong>uman-Centered <strong>E</strong>valuation<br>
+                and <strong>A</strong>uditing of <strong>L</strong>anguage Models</p>
+        </div>
+        <!-- Pittsburgh artwork from https://chi2027.acm.org/wp-content/themes/chi2027-custom/images/big-banner-cityscape.svg -->
+        <img class="skyline" src="assets/chi2027-cityscape.svg" width="2763" height="628" alt="">
+        <div class="event">
+            <span>Pittsburgh, PA</span>
+            <span><a href="https://chi2027.acm.org/">CHI 2027</a> · May 10–14, 2027</span>
+            <span>Workshop date <b>· To be announced</b></span>
         </div>
     </header>
 
-    <div class="text-section-padded">
-        <article class="cf ph3 ph5-ns pv5" id="overview">
-            <header class="fn fl-ns w-30-ns pr4-ns">
-                <h1 class="f3 lh-title fw5 mb3 mt0 pt3 bt bw2 accent-txt">
-                    Overview
-                </h1>
-            </header>
-            <div class="fn fl-ns w-70-ns">
-                <p class="f5 lh-copy mt0-ns">
-                <b>HEAL is back for its third iteration at CHI 2026!</b> This workshop addresses the ongoing "evaluation crisis" in LLM research and practice by bringing together HCI and AI researchers to rethink LLM evaluation and auditing from a human-centered perspective.
-                </p>
-                <p class="f5 lh-copy">
-                Building on successful workshops at CHI 2024 and CHI 2025, we continue exploring topics around understanding stakeholders' needs and goals, establishing human-centered evaluation and auditing methods, developing tools and resources, and fostering community collaboration.
-                </p>
+    <main class="wrap">
+        <section id="overview">
+            <h2>Overview</h2>
+            <div>
+                <p><strong>HEAL returns to CHI for its fourth year.</strong> Researchers and practitioners in HCI and AI will meet in Pittsburgh to explore how to evaluate and audit language models from a human-centered perspective.</p>
+                <p>Previous HEAL workshops explored stakeholder needs, evaluation contexts, and the role of AI agents in evaluation. This year’s theme, <strong>Evaluating Evaluations</strong>, asks how we can assess the quality, validity, and consequences of the very methods and practices we use to evaluate language models.</p>
             </div>
-        </article>
+        </section>
 
-        <article class="cf ph3 ph5-ns pv5" id="theme">
-            <header class="fn fl-ns w-30-ns pr4-ns">
-                <h1 class="f3 lh-title fw5 mb3 mt0 pt3 bt bw2 accent-txt">
-                    Special Theme
-                </h1>
-            </header>
-            <div class="fn fl-ns w-70-ns">
-                <p class="f5 lh-copy mt0-ns">
-                <b>AI Agents-in-the-Loop:</b> As practitioners increasingly turn to AI agents as evaluation partners, we must critically examine how to maintain human-centered approaches while leveraging agent capabilities for scale and efficiency. This year's theme explores the emerging frontier where human judgment meets agent automation—addressing fundamental questions about task allocation, meta-evaluation of evaluator agents, and the design of safeguards that preserve human agency while benefiting from automation.
-                </p>
-            </div>
-        </article>
-
-        <article class="cf ph3 ph5-ns pv5" id="keynote">
-            <header class="fn fl-ns w-30-ns pr4-ns">
-                <h1 class="f3 lh-title fw5 mb3 mt0 pt3 bt bw2 accent-txt">
-                    Keynote Speaker
-                </h1>
-            </header>
-            <div class="fn fl-ns w-70-ns">
-                <div class="flex items-start">
-                    <div class="w4 w5-ns flex-shrink-0">
-                        <div class="aspect-ratio aspect-ratio--1x1">
-                            <img src="./assets/toby.jpg" class="db bg-center cover aspect-ratio--object br-100" style="object-fit: cover;">
-                        </div>
-                        <a href="https://toby.li/" class="ph2 ph0-ns pb3 link db tc" target="_blank">
-                            <p class="f5-ns mb0 fw6 black-90">Toby Jia-Jun Li</p>
-                            <p class="f6 fw4 mt2 black-60">University of Notre Dame</p>
-                        </a>
-                    </div>
-                    <div class="pl4 f5 lh-copy">
-                        <p class="mt0">Toby Jia-Jun Li is an Assistant Professor in the Department of Computer Science and Engineering at the University of Notre Dame, where he leads the SaNDwich Lab and directs the Human-Centered Responsible AI Lab in the Lucy Family Institute for Data &amp; Society. His research lies at the intersection of HCI, AI, and end-user software engineering, where he uses human-centered methods to design, build, and study interactive systems that empower individuals to create, configure, and extend AI-powered systems. He received his Ph.D. in Human-Computer Interaction from Carnegie Mellon University.</p>
-                    </div>
-                </div>
-            </div>
-        </article>
-
-        <article class="cf ph3 ph5-ns pv5" id="info">
-            <header class="fn fl-ns w-30-ns pr4-ns">
-                <h1 class="f3 lh-title fw5 mb3 mt0 pt3 bt bw2 accent-txt">
-                    Key Information & Agenda
-                </h1>
-            </header>
-            <div class="fn fl-ns w-70-ns">
-                <p><b>Workshop date</b>: Wednesday, April 15, 2026</p>
-                <p><b>Time</b>: 14:15–15:45 and 16:30–18:00 CEST</p>
-                <p><b>Location</b>: International Barcelona Convention Center — P1 Room 116</p>
-                <p><b>Contact</b>: heal.workshop@gmail.com</p>
-
-                <ul class="agenda-list">
-                    <li>
-                        <h3>Session 1</h3>
-                    </li>
-                    <li>
-                        <h3>Opening</h3>
-                        <p>Time: 14:15–14:25 CEST</p>
-                    </li>
-                    <li>
-                        <h3>Keynote</h3>
-                        <p>Time: 14:25–15:00 CEST</p>
-                    </li>
-                    <li>
-                        <h3>Interactive Poster Session</h3>
-                        <p>Time: 15:00–15:45 CEST</p>
-                    </li>
-                    <li>
-                        <h3>Session 2</h3>
-                    </li>
-                    <li>
-                        <h3>Agent-in-the-Loop Scenario Exploration</h3>
-                        <p>Time: 16:30–17:15 CEST</p>
-                    </li>
-                    <li>
-                        <h3>Plenary Discussion</h3>
-                        <p>Time: 17:15–17:45 CEST</p>
-                    </li>
-                    <li>
-                        <h3>Research Agenda & Future Collaborations</h3>
-                        <p>Time: 17:45–18:00 CEST</p>
-                    </li>
+        <section id="theme">
+            <h2>Special Theme</h2>
+            <div>
+                <p>We invite contributions that explore five interconnected dimensions of evaluating evaluations.</p>
+                <ul class="topics">
+                    <li><strong>Instruments.</strong> Does a benchmark, metric, or rubric measure what it claims to measure?</li>
+                    <li><strong>Evaluators.</strong> When can an AI evaluator reliably stand in for human judgment, and whose perspectives might it miss?</li>
+                    <li><strong>Procedures.</strong> Do the study design, sampling, and analysis support the conclusions we draw about the model?</li>
+                    <li><strong>Institutions.</strong> Do auditors have the access and independence they need to conduct credible evaluations?</li>
+                    <li><strong>Consequences.</strong> How do evaluations shape what developers optimize for, and who bears the risks of conducting them?</li>
                 </ul>
-                <p class="f5 lh-copy mt0-ns">
-                    All times displayed are in local Barcelona time (CEST).
-                </p>
-                <p class="f5 lh-copy mt3">
-                    <span class="accent-txt fw6">Please note:</span> Authors of submitted and accepted work have reserved spaces at the workshop and will present their contributions in the interactive poster session. Others are warmly welcome to join as audience members as long as on-site capacity allows. This is a new format we are trying this year, so we appreciate your flexibility as we see how it goes on premise.
-                </p>
             </div>
-        </article>
+        </section>
 
-        <article class="cf ph3 ph5-ns pv5" id="accepted">
-            <header class="fn fl-ns w-30-ns pr4-ns">
-                <h1 class="f3 lh-title fw5 mb3 mt0 pt3 bt bw2 accent-txt">
-                    Accepted Work
-                </h1>
-            </header>
-            <div class="fn fl-ns w-70-ns">
-                <p class="f5 lh-copy mt0-ns">
-                    <ul>
-                        <li class="pv1"><b>Auditing the auditor: evaluating and implementing LLMs and agentic AI performance within heterogeneous data, zero fault-tolerant environment of financial audit and analysis</b> - Jingkun (Charly) Zhu, Wojtek Buczynski <a href = "chi2026_papers/Auditing the auditor evaluating and implementing LLMs and agentic AI performance.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Auditing Text-to-Image Model Safety under Implicit Prompts with Human and LLM-Assisted Evaluation</b> - Shiqi Chen, Zhaofeng Niu, Bowen Wang, Yang Song, Isidro Butaslac, Liangzhi Li <a href = "chi2026_papers/Auditing Text-to-Image Model Safety under Implicit Prompts with Human and LLM-As.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Balancing Emergence and Controllability of Dynamic-Generative Games through Human-AI Co-Authorization</b> - Minji Kim <a href = "chi2026_papers/Balancing Emergence and Controllability of Dynamic-Generative Games through Huma.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Casual as an Anchor: Resolving Supervision Misalignment in Formality Transfer Dataset</b> - Hyojeong Yu, Minsung Kim, Hyukhun Koh, Kyomin Jung <a href = "chi2026_papers/Casual as an Anchor Resolving Supervision Misalignment in Formality Transfer Dat.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Child Safety in Generative AI: An Expert-Guided and Incident-Grounded Evaluation Framework</b> - Haein Kong <a href = "chi2026_papers/Child Safety in Generative AI An Expert-Guided and Incident-Grounded Evaluation .pdf">[Link]</a></li>
-                        <li class="pv1"><b>CUAAudit: Meta-Evaluation of Vision-Language Models as Auditors of Autonomous Computer-Use Agents</b> - Marta Sumyk, Oleksandr Kosovan <a href = "chi2026_papers/CUAAudit Meta-Evaluation of Vision-Language Models as Auditors of Autonomous Com.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Evaluating LLM-Generated Lessons from the Language Learning Students' Perspective: A Short Case Study on Duolingo</b> - Carlos Rafael Catalan, Patricia Nicole Monderin, Lheane Marie Dizon, Gap Estrella, Raymund John Sarmiento, Marie Antoinette Patalagsa <a href = "chi2026_papers/Evaluating LLM-Generated Lessons from the Language Learning Students Perspective.pdf">[Link]</a></li>
-                        <li class="pv1"><b>From Method to Interface: Human-Centred Auditing Under Resource and Access Constraints</b> - Anonymous Author(s) <a href = "chi2026_papers/From Method to Interface Human-Centred Auditing Under Resource and Access Constr.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Human-Centered Evaluation of an LLM-Based Process Modeling Copilot: A Mixed-Methods Study with Domain Experts</b> - Chantale Lauer, Peter Pfeiffer, Nijat Mehdiyev <a href = "chi2026_papers/Human-Centered Evaluation of an LLM-Based Process Modeling Copilot A Mixed-Metho.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Human-Centred LLM Privacy Audits: Findings and Frictions</b> - Dimitri Staufer, David Hartmann <a href = "chi2026_papers/Human-Centred LLM Privacy Audits Findings and Frictions.pdf">[Link]</a></li>
-                        <li class="pv1"><b>HumanAgencyBench: Scalable Evaluation of Human Agency Support in AI Assistants</b> - Benjamin Sturgeon, Jacob Haimes, Daniel Samuelson, Jacy Reese Anthis <a href = "chi2026_papers/HumanAgencyBench Scalable Evaluation of Human Agency Support in AI Assistants.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Identifying Harm in Personalized, Generative AI Systems Requires User-Centered Auditing at the Interaction Level</b> - Hannah Cha <a href = "chi2026_papers/Identifying Harm in Personalized Generative AI Systems Requires User-Centered Au.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Investigation of Expressiveness Performance of Large Language Models for HRM Simulations</b> - Atsuhiro Fujii, Kazuma Negita, Keisuke Masuda, Wataru Uno, Daisuke Nakama <a href = "chi2026_papers/Investigation of Expressiveness Performance of Large Language Models for HRM Sim.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Invisible Saboteurs: Sycophantic LLMs Mislead Novices in Problem-Solving Tasks</b> - Majeed Kazemitabaar, Jessica Y. Bo, Mengqing Deng, Michael Inzlicht, Ashton Anderson <a href = "chi2026_papers/Invisible Saboteurs Sycophantic LLMs Mislead Novices in Problem-Solving Tasks.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Learning from Learners: Human-Centered Evaluation of Conversational Agents in Educational Settings</b> - Emily Doherty, Michael Buchanan, E. Margaret Perkoff, Indrani Dey, Leanne Hirshfield <a href = "chi2026_papers/Learning from Learners Human-Centered Evaluation of Conversational Agents in Edu.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Managing Multi-Agent Research Systems: A Dashboard for Human Oversight of Coordinating AI Agents</b> - Brian Kitano, Bryan Russett, Evan Carlson, Alex Kesling <a href = "chi2026_papers/Managing Multi-Agent Research Systems A Dashboard for Human Oversight of Coordin.pdf">[Link]</a></li>
-                        <li class="pv1"><b>No Man Is an Island: Explainable Graph-LLM Agents for Real-Time Clinical Reasoning</b> - Ratna Kandala, Akshata Kishore Moharir, Niva Manchanda, Samantha Adorno <a href = "chi2026_papers/No Man Is an Island Explainable Graph-LLM Agents for Real-Time Clinical Reasonin.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Position: We Must Proactively Address AI Safety Debt</b> - Peter Wallich, Raymond Douglas <a href = "chi2026_papers/Position We Must Proactively Address AI Safety Debt.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Reporting and Reviewing LLM-Integrated Systems in HCI: Challenges and Considerations</b> - Eugene Syriani, Ian Arawjo, Karla Felix Navarro <a href = "chi2026_papers/Reporting and Reviewing LLM-Integrated Systems in HCI Challenges and Considerati.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Severity-Dependent Bias in LLM Evaluators: A Span-Level Audit of Polarizing Language Detection in Everyday News</b> - Prerana Khatiwada, Kathleen Higgins, Ashrey Mahesh, Varun Pappu, Benjamin E. Bagozzi, Matthew Louis Mauriello <a href = "chi2026_papers/Severity-Dependent Bias in LLM Evaluators A Span-Level Audit of Polarizing Langu.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Surfacing Governing Principles for Chatbots: A Workbench and Comparative Study</b> - M. Antonietta Grasso, Jisun Park, Jutta Willamowski, Laurent Besacier, Jos Rozen <a href = "chi2026_papers/Surfacing Governing Principles for Chatbots A Workbench and Comparative Study.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Synthetic user requirements: Sense making at early stages of product development</b> - Valeria Resendez, Andrew Hornback, Harinishree Sathu, J. Ben Tamo, Yining Yuan, Nese Baz, Funda Yildirim, Russell Chan, May D. Wang, Maria Fernanda Cabrera, Simone Borsci <a href = "chi2026_papers/Synthetic user requirements Sense making at early stages of product development.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Through the Looking Glass of Multilingual AI: Contrasting Language- and Name Script-Dependent Ethnic Hierarchies in GPT and DeepSeek</b> - Annabella Sakunkoo, Jonathan Sakunkoo <a href = "chi2026_papers/Through the Looking Glass of Multilingual AI Contrasting Language- and Name Scri.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Verbalizing LLMs' Assumptions About the User to Calibrate Expectations and Reduce Sycophancy</b> - Myra Cheng, Sunny Yu, Lujain Ibrahim, Diyi Yang, Dan Jurafsky <a href = "chi2026_papers/Verbalizing LLMs Assumptions About the User to Calibrate Expectations and Reduce.pdf">[Link]</a></li>
-                        <li class="pv1"><b>When Humans Become Regime Stabilizers: A Hidden Failure Mode in Agent-in-the-Loop LLM Evaluation</b> - Vinicius Buri Lux <a href = "chi2026_papers/When Humans Become Regime Stabilizers A Hidden Failure Mode in Agent-in-the-Loop.pdf">[Link]</a></li>
-                        <li class="pv1"><b>When Should Agents Evaluate? A Principled Framework for Human-AI Task Allocation in Language Model Evaluation</b> - Sasha Mitts <a href = "chi2026_papers/When Should Agents Evaluate A Principled Framework for Human-AI Task Allocation .pdf">[Link]</a></li>
-                        <li class="pv1"><b>When Your Boss is an AI: Identity Label Bias in LLM Task Allocation Decisions</b> - Amirsiavosh Bashardoust, Selma Riedo, Yuanjun Feng, Yash Raj Shrestha <a href = "chi2026_papers/When Your Boss is an AI Identity Label Bias in LLM Task Allocation Decisions.pdf">[Link]</a></li>
-                        <li class="pv1"><b>Revitalizing Local Democracy: A Human-Centered Audit of LLMs in City Council Journalism</b> - David Xia, Chris Maury <a href = "chi2026_papers/Revitalizing Local Democracy A Human-Centered Audit of LLMs in City Council Jou.pdf">[Link]</a></li>
-                    </ul>
-                </p>
+        <section id="cfp">
+            <h2>Call for Participation</h2>
+            <div>
+                <p>We welcome researchers and practitioners at all career stages. Submit a position paper or a short paper with preliminary findings. We also welcome work on human-centered evaluation and auditing of language models beyond this year’s theme.</p>
+                <p><strong>Format.</strong> Up to 4 pages in CHI double-column format, excluding references.</p>
+                <p><strong>Review.</strong> Reviewers will consider relevance, quality, and the potential to spark discussion. We plan to share accepted papers on this website.</p>
+                <p><strong>Attendance.</strong> At least one author of each accepted paper must attend in person. All CHI attendees are welcome, with priority given to authors of accepted papers.</p>
+                <p><strong>Submissions.</strong> We’ll post the OpenReview link and submission instructions here when the call opens.</p>
             </div>
-        </article>
+        </section>
 
-        <article class="cf ph3 ph5-ns pv5" id="cfp">
-            <header class="fn fl-ns w-30-ns pr4-ns">
-                <h1 class="f3 lh-title fw5 mb3 mt0 pt3 bt bw2 accent-txt">
-                    Call for Participation
-                </h1>
-            </header>
-            <div class="fn fl-ns w-60-ns">
-                <p class="f5 lh-copy mt0-ns">
-                    We welcome participants working on human-centered evaluation and auditing of language models. Topics of interest include, but are not limited to:
+        <section id="dates">
+            <h2>Important Dates</h2>
+            <dl>
+                <div><dt>Paper submission deadline</dt><dd>To be announced</dd></div>
+                <div><dt>Notification of acceptance</dt><dd>To be announced</dd></div>
+                <div><dt>Camera-ready deadline</dt><dd>To be announced</dd></div>
+                <div><dt>CHI 2027 in Pittsburgh</dt><dd>May 10–14, 2027</dd></div>
+                <div><dt>Workshop date and time</dt><dd>To be announced</dd></div>
+            </dl>
+        </section>
 
-                    <ul>
-                        <li class="pv1">Empirical understanding of stakeholders' needs and goals in LLM evaluation and auditing</li>
-                        <li class="pv1">Human-centered evaluation and auditing methods for LLMs</li>
-                        <li class="pv1">Tools, processes, and guidelines for LLM evaluation and auditing</li>
-                        <li class="pv1">Discussion of regulatory measures and public policies for LLM auditing</li>
-                        <li class="pv1">Ethics in LLM evaluation and auditing</li>
-                    </ul>
+        <section id="keynote">
+            <h2>Keynote Speaker</h2>
+            <p>To be announced</p>
+        </section>
 
-                    <b>Special Theme: AI Agents-in-the-Loop.</b> We invite papers engaging with this year's theme, including:
-                    <ul>
-                        <li class="pv1">Task allocation and workflow integration between human evaluators and AI agents</li>
-                        <li class="pv1">Impact of hybrid human-AI approaches on vulnerability discovery</li>
-                        <li class="pv1">Meta-evaluation frameworks for assessing trustworthiness of AI agents as auditing tools</li>
-                        <li class="pv1">Methodologies for evaluating complex agent behaviors (multi-step reasoning, tool use, emergent patterns)</li>
-                        <li class="pv1">Design patterns and safeguards for maintaining human oversight in automated evaluation</li>
-                        <li class="pv1">Empirical studies of agent-assisted evaluation in practice</li>
-                    </ul>
-                </p>
-                <p class="f5 lh-copy mt0-ns">
-                    <p class="pv1"><a style="font-weight: 700;">Submission Format:</a> 2-6 pages ACM double-column, excluding references.</p>
-                    <p class="pv1"><a style="font-weight: 700;">Submission Types:</a> Position papers, full or in-progress empirical studies, literature reviews, system demos, method descriptions, or encore of published work (non-archival).</p>
-                    <p class="pv1"><a style="font-weight: 700;">Review Process:</a> Double-blind (except encore submissions). Papers will be selected based on the quality of the submission and diversity of perspectives to allow for a meaningful exchange of knowledge between a broad range of stakeholders.</p>
-                    <p><a style="font-weight: 700;">Templates: </a> <a class="accent-txt" href="https://www.acm.org/binaries/content/assets/publications/word_style/interim-template-style/interim-layout.docx">[Word]</a> <a class="accent-txt" href="https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip">[LaTeX]</a> <a class="accent-txt" href="https://www.overleaf.com/latex/templates/acm-conference-proceedings-primary-article-template/wbvnghjbzwpc">[Overleaf]</a></p>
-                    <p><a style="font-weight: 700;">Notes: </a>                    <ul>
-                        <li class="pv1">We encourage authors who submit also to help with the review process.</li>
-                        <li class="pv1">For an encore submission, you do not need to anonymize the submission. Encore submissions will go through a jury review process. </li>
-                        <li class="pv1">Please use \documentclass[sigconf,anonymous]{acmart} for submission. </li>
-                        <li class="pv1">Please be aware of OpenReview's moderation policy for newly created profiles: new profiles created without an institutional email will go through a moderation process that can take up to two weeks, while new profiles created with an institutional email will be activated automatically. </li>
-                    </ul></p>
-                </p>
-                <p>
-                    <a class="f6 link grow br3 ba bw1 ph3 pv2 mb2 dib accent-txt" href="https://openreview.net/group?id=ACM.org/CHI/2026/Workshop/HEAL" target="_blank">→ Submit Your Paper</a>
-                </p>
+        <section id="info">
+            <h2>Workshop Program</h2>
+            <div>
+                <p>We’re planning two 90-minute sessions in Pittsburgh, with a break in between. Exact times and room details will be announced here.</p>
+                <h3>Session 1 · Keynote and lightning talks</h3>
+                <p>After the keynote and Q&amp;A, authors will introduce their papers in one minute with a single slide. At each table, participants will pick an evaluation and discuss what it measured and what it might have missed.</p>
+                <h3>Session 2 · Exchanging evaluation challenges</h3>
+                <p>Each group will share its example with another table. The other group will suggest how to investigate the problem and what evidence to collect. Together we’ll build a shared mind map of the cases, proposed methods, and open questions.</p>
             </div>
-        </article>
+        </section>
 
-        <article class="cf ph3 ph5-ns pv5" id="organizers">
-            <header class="fn fl-ns w-30-ns pr4-ns">
-                <h1 class="f3 lh-title fw5 mb3 mt0 pt3 bt bw2 accent-txt">
-                    Organizers
-                </h1>
-            </header>
-            <div class="fn fl-ns w-70-ns">
-                <section class="cf w-200 pa2-ns">
-                    <div class="cf w-100 measure-wide">
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/willem.jpg" class="db bg-center cover aspect-ratio--object br-100" style="object-fit: cover;">
-                            </div>
-                            <a href="https://willemvandermaden.com" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Willem van der Maden</p>
-                                <p class="f6 fw4 mt2 black-60">IT University of Copenhagen</p>
-                            </a>
-                        </div>
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/deng.jpg" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="https://www.wesleydeng.com/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Wesley Hanwen Deng</p>
-                                <p class="f6 fw4 mt2 black-60">Carnegie Mellon University</p>
-                            </a>
-                        </div>
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/yulu.png" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="https://yululiu.github.io/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Yu Lu Liu</p>
-                                <p class="f6 fw4 mt2 black-60">Johns Hopkins University</p>
-                            </a>
-                        </div>
-                    </div>
+        <section id="organizers">
+            <h2>Organizers</h2>
+            <ul class="people">
+                <li>
+                    <a href="https://ianarawjo.com/">
+                        <img loading="lazy" src="assets/ian.webp" width="160" height="160" alt="">
+                        Ian Arawjo
+                    </a>
+                    <span>Université de Montréal</span>
+                </li>
+                <li>
+                    <a href="https://jingyuezjy.github.io/">
+                        <img loading="lazy" src="assets/jingyue.webp" width="160" height="160" alt="" style="object-position: 50% 6.72%">
+                        Jingyue Zhang
+                    </a>
+                    <span>Université de Montréal</span>
+                </li>
+                <li>
+                    <a href="https://www.wesleydeng.com/">
+                        <img loading="lazy" src="assets/deng.webp" width="160" height="160" alt="">
+                        Wesley Hanwen Deng
+                    </a>
+                    <span>Microsoft Research</span>
+                </li>
+                <li>
+                    <a href="https://yululiu.github.io/">
+                        <img loading="lazy" src="assets/yulu.webp" width="160" height="160" alt="">
+                        Yu Lu Liu
+                    </a>
+                    <span>Johns Hopkins University</span>
+                </li>
+                <li>
+                    <a href="https://scholar.google.com/citations?user=BkEdnPMAAAAJ&amp;hl=en">
+                        <img loading="lazy" src="assets/han.webp" width="160" height="160" alt="">
+                        Han Jiang
+                    </a>
+                    <span>Johns Hopkins University</span>
+                </li>
+                <li>
+                    <a href="https://valeriechen.github.io/">
+                        <img loading="lazy" src="assets/valerie.webp" width="160" height="160" alt="">
+                        Valerie Chen
+                    </a>
+                    <span>Stanford University</span>
+                </li>
+                <li>
+                    <a href="https://recherche.umontreal.ca/english/our-researchers/directory-of-professors/researcher/is/in18930/">
+                        <img loading="lazy" src="assets/eugene.webp" width="160" height="160" alt="">
+                        Eugene Syriani
+                    </a>
+                    <span>Université de Montréal</span>
+                </li>
+                <li>
+                    <a href="https://haotian-li.com/">
+                        <img loading="lazy" src="assets/haotian.webp" width="160" height="160" alt="">
+                        Haotian Li
+                    </a>
+                    <span>Microsoft Research Asia</span>
+                </li>
+                <li>
+                    <a href="https://willemvandermaden.com/">
+                        <img loading="lazy" src="assets/willem.webp" width="160" height="160" alt="">
+                        Willem van der Maden
+                    </a>
+                    <span>IT University of Copenhagen</span>
+                </li>
+                <li>
+                    <a href="https://juhokim.com/">
+                        <img loading="lazy" src="assets/kim.webp" width="160" height="160" alt="">
+                        Juho Kim
+                    </a>
+                    <span>KAIST</span>
+                </li>
+                <li>
+                    <a href="https://qveraliao.com/">
+                        <img loading="lazy" src="assets/liao.webp" width="160" height="160" alt="">
+                        Q. Vera Liao
+                    </a>
+                    <span>University of Michigan, Ann Arbor</span>
+                </li>
+                <li>
+                    <a href="https://cocoxu.github.io/">
+                        <img loading="lazy" src="assets/wei.webp" width="160" height="160" alt="">
+                        Wei Xu
+                    </a>
+                    <span>Georgia Institute of Technology</span>
+                </li>
+                <li>
+                    <a href="https://www.motahhare.com/">
+                        <img loading="lazy" src="assets/eslami.webp" width="160" height="160" alt="">
+                        Motahhare Eslami
+                    </a>
+                    <span>Carnegie Mellon University</span>
+                </li>
+                <li>
+                    <a href="https://ziangxiao.com/">
+                        <img loading="lazy" src="assets/xiao.webp" width="160" height="160" alt="">
+                        Ziang Xiao
+                    </a>
+                    <span>Johns Hopkins University</span>
+                </li>
+            </ul>
+        </section>
 
-                    <div class="cf w-100 measure-wide">
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/han.jpg" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="#" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Han Jiang</p>
-                                <p class="f6 fw4 mt2 black-60">Johns Hopkins University</p>
-                            </a>
-                        </div>
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/valerie.png" class="db bg-center cover aspect-ratio--object br-100" style="object-fit: cover;">
-                            </div>
-                            <a href="https://valeriechen.github.io/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Valerie Chen</p>
-                                <p class="f6 fw4 mt2 black-60">Carnegie Mellon University</p>
-                            </a>
-                        </div>
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/haotian.jpg" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="https://haotian-li.com/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Haotian Li</p>
-                                <p class="f6 fw4 mt2 black-60">Microsoft Research Asia</p>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cf w-100 measure-wide">
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/kim.jpg" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="https://juhokim.com/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Juho Kim</p>
-                                <p class="f6 fw4 mt2 black-60">KAIST</p>
-                            </a>
-                        </div>
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/liao.jpg" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="http://qveraliao.com/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Q. Vera Liao</p>
-                                <p class="f6 fw4 mt2 black-60">University of Michigan, Ann Arbor</p>
-                            </a>
-                        </div>
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/wei.png" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="https://cocoxu.github.io/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Wei Xu</p>
-                                <p class="f6 fw4 mt2 black-60">Georgia Institute of Technology</p>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cf w-100 measure-wide">
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/eslami.jpg" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="https://www.motahhare.com/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Motahhare Eslami</p>
-                                <p class="f6 fw4 mt2 black-60">Carnegie Mellon University</p>
-                            </a>
-                        </div>
-                        <div class="fl w-third pa2">
-                            <div class="aspect-ratio aspect-ratio--1x1">
-                                <img src="./assets/xiao.png" class="db bg-center cover aspect-ratio--object br-100">
-                            </div>
-                            <a href="https://ziangxiao.com/" class="ph2 ph0-ns pb3 link db" target="_blank">
-                                <p class="f5-ns mb0 fw6 black-90">Ziang Xiao</p>
-                                <p class="f6 fw4 mt2 black-60">Johns Hopkins University</p>
-                            </a>
-                        </div>
-                    </div>
-                </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>For questions about submissions, attendance, or accessibility, email <a href="mailto:heal.workshop@gmail.com">heal.workshop@gmail.com</a>.</p>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">
+            <a class="brand" href="#top">HEAL <span>@</span> CHI ’27</a>
+            <div class="past">
+                <a href="chi2026.html">CHI 2026</a>
+                <a href="chi2025.html">CHI 2025</a>
+                <a href="chi2024.html">CHI 2024</a>
             </div>
-        </article>
-    </div>
-
-
-    <footer class="pv4 ph3 ph5-m ph6-l mid-gray">
-        <small class="f6 db tc">HEAL@CHI'26</small>
+            <a href="https://chi2027.acm.org/">Pittsburgh illustration by CHI 2027</a>
+        </div>
     </footer>
 
+    <script>
+        const nav = document.querySelector('nav');
+        const toggle = nav.querySelector('button');
+        const past = nav.querySelector('details');
 
+        function closeMenu() {
+            past.open = false;
+            toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        toggle.addEventListener('click', () => {
+            if (toggle.getAttribute('aria-expanded') === 'true') closeMenu();
+            else toggle.setAttribute('aria-expanded', 'true');
+        });
+        document.addEventListener('click', event => {
+            if (!nav.contains(event.target) || event.target.closest('a')) closeMenu();
+        });
+        document.addEventListener('keydown', event => {
+            if (event.key !== 'Escape') return;
+            if (past.open) {
+                past.open = false;
+                past.querySelector('summary').focus();
+            } else if (toggle.getAttribute('aria-expanded') === 'true') {
+                closeMenu();
+                toggle.focus();
+            }
+        });
+    </script>
 </body>
-
 </html>
